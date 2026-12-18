@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Simple Talk on the Mac speaks plain HTTP inside the home network (protocol v1). Android cannot scope
+    cleartext to private address ranges, so it is allowed here and MacClient refuses any non-local address.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

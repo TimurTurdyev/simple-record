@@ -1,0 +1,68 @@
+Simple Record
+Copyright 2026 Timur Turdyev
+https://github.com/TimurTurdyev/simple-record - source code and issues
+https://timcode.ru - the author
+
+The source code is licensed under the Apache License, Version 2.0 (see LICENSE).
+The name "Simple Record", its icon and the official builds stay with the author.
+
+The app is built with third-party software, each part under its own license.
+
+Bundled in the APK
+------------------
+
+scrcpy-server (https://github.com/Genymobile/scrcpy),
+Copyright (C) 2018 Genymobile, Copyright (C) 2018-2026 Romain Vimont,
+Apache License 2.0. Downloaded during the build and shipped as an asset.
+The helper's own audio capture (shell/audio) is ported from scrcpy v4.0
+(FakeContext, Workarounds, audio capture), under the same license.
+
+LibADB Android (https://github.com/MuntashirAkon/libadb-android),
+Copyright (C) Muntashir Al-Islam, Apache License 2.0.
+
+spake2-java (https://github.com/MuntashirAkon/spake2-java), a dependency of LibADB Android,
+Copyright 2021 Muntashir Al-Islam, GNU LGPL v3.0. Its native library libspake2.so is built from
+spake2-c (https://github.com/MuntashirAkon/spake2-c), LGPL-3.0 or later, with portions under
+the Apache License 2.0, LGPL-2.1 (SHA-512 from glibc) and MIT. The library is loaded as a separate
+shared object and can be replaced.
+
+Conscrypt (https://github.com/google/conscrypt),
+Copyright (C) The Android Open Source Project, Apache License 2.0.
+Its native library libconscrypt_jni.so includes BoringSSL (https://boringssl.googlesource.com/boringssl),
+under the OpenSSL and SSLeay licenses and the ISC license.
+
+Bouncy Castle (https://www.bouncycastle.org), MIT License.
+
+sherpa-onnx (https://github.com/k2-fsa/sherpa-onnx),
+Copyright (c) 2022-2026 Xiaomi Corporation, Apache License 2.0. Downloaded during the build.
+Its native libraries include:
+  - ONNX Runtime (https://github.com/microsoft/onnxruntime), Copyright (c) Microsoft Corporation, MIT License;
+  - espeak-ng (https://github.com/espeak-ng/espeak-ng), GNU GPL v3.0, in libsherpa-onnx-jni.so
+    and libsherpa-onnx-c-api.so, used by sherpa-onnx's text-to-speech part. Simple Record does not
+    call text-to-speech, but the code is in the official APK; see "License" in README.md;
+  - piper-phonemize (https://github.com/rhasspy/piper-phonemize), MIT License;
+  - kaldi-native-fbank, kaldi-decoder and kaldifst (https://github.com/k2-fsa), Apache License 2.0;
+  - OpenFst (https://www.openfst.org), Apache License 2.0;
+  - simple-sentencepiece (https://github.com/pkufool/simple-sentencepiece), Apache License 2.0;
+  - cppjieba (https://github.com/yanyiwu/cppjieba), MIT License;
+  - nlohmann/json (https://github.com/nlohmann/json), MIT License.
+
+Silero VAD model (https://github.com/snakers4/silero-vad),
+Copyright (c) 2020-present Silero Team, MIT License. Downloaded during the build and shipped as an asset.
+
+Apache Commons Compress, Commons IO, Commons Lang and Commons Codec (https://commons.apache.org),
+Copyright The Apache Software Foundation, Apache License 2.0.
+This product includes software developed at The Apache Software Foundation (https://www.apache.org/).
+
+AndroidX, Jetpack Compose and Media3 (https://developer.android.com/jetpack), Google, Apache License 2.0.
+Kotlin standard library, kotlinx.coroutines and kotlinx.serialization (https://kotlinlang.org),
+JetBrains, Apache License 2.0. Guava (Google), Okio (Square) and JSpecify, Apache License 2.0.
+
+Downloaded by the app when the user asks
+----------------------------------------
+
+GigaAM v3 speech models (https://github.com/salute-developers/GigaAM),
+Copyright (c) 2024 GigaChat Team, MIT License, in the sherpa-onnx build from its releases.
+
+Voice print model ERes2Net base from 3D-Speaker (https://github.com/modelscope/3D-Speaker),
+by the 3D-Speaker team (Alibaba DAMO Academy), Apache License 2.0, in the sherpa-onnx build.
